@@ -1,0 +1,35 @@
+:root{
+  --fs:16px;--dens:1;--spd:1;--ai:100;--ctl:44px;
+  --u:calc(4px*var(--dens));
+  --sp-1:var(--u);--sp-2:calc(var(--u)*2);--sp-3:calc(var(--u)*3);--sp-4:calc(var(--u)*4);
+  --sp-5:calc(var(--u)*6);--sp-6:calc(var(--u)*8);--sp-7:calc(var(--u)*12);
+  --r-sm:6px;--r-md:10px;--r-lg:16px;
+  --font-mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --font-sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-ui:var(--font-sans);
+  --bg:#0a0c0d;--bg-1:#101314;--bg-2:#161a1c;--bg-3:#1e2326;
+  --line:#242a2e;--line-2:#323a3f;
+  --tx:#e6eaec;--tx-2:#a3adb3;--tx-3:#6f7a81;
+  --accent:#3ddc84;--accent-rgb:61,220,132;
+  --accent-soft:rgba(var(--accent-rgb),.12);
+  --accent-line:rgba(var(--accent-rgb),.4);
+  --accent-fg:#06140b;
+  --danger:#e5766d;
+  --sh-1:0 1px 2px rgba(0,0,0,.45);
+  --sh-2:0 8px 24px rgba(0,0,0,.5);
+  --sh-3:0 -8px 40px rgba(0,0,0,.55);
+  --d-fast:calc(140ms*var(--spd));--d-med:calc(240ms*var(--spd));--d-slow:calc(420ms*var(--spd));
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+  --safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px);
+  --hdr:56px;--nav:64px;
+}
+[data-theme="matrix"]{--accent:#3ddc84;--accent-rgb:61,220,132}
+[data-theme="teal"]{--accent:#2dd4bf;--accent-rgb:45,212,191}
+[data-theme="lime"]{--accent:#a3e635;--accent-rgb:163,230,53}
+[data-theme="amber"]{--accent:#f5a524;--accent-rgb:245,165,36}
+[data-density="compact"]{--dens:.8;--ctl:38px}
+[data-radius="0"]{--r-sm:2px;--r-md:3px;--r-lg:4px}
+[data-radius="1"]{--r-sm:4px;--r-md:6px;--r-lg:10px}
+[data-radius="3"]{--r-sm:10px;--r-md:16px;--r-lg:24px}
+[data-font="mono"]{--font-ui:var(--font-mono)}
